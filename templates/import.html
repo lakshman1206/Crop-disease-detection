@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Plant Disease Detection</title>
+
+<link href="{{ url_for('static', filename='css/bootstrap.min.css') }}" rel="stylesheet">
+
+<link href="{{ url_for('static', filename='css/test.css') }}" rel="stylesheet">
+
+<script src="{{ url_for('static', filename='js/jquery.min.js') }}"></script>
+<script src="{{ url_for('static', filename='js/bootstrap.min.js') }}"></script>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand">🌿 PLANT DISEASE DETECTION</a>
+
+</div>
+
+</nav>
+
+{% block content %}
+{% endblock %}
+
+<footer>
+
+<div class="foot">
+
+AI Powered Plant Disease Prediction System
+
+</div>
+
+</footer>
+
+</body>
+
+</html>
